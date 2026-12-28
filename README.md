@@ -114,3 +114,23 @@ Built 13 Dec 2026, upgraded v12.2 → v20.0 and then v21.0 → v1000.0 the same 
 ## Contribute
 
 Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions are welcome via pull request and are licensed to Joel Garland / Xgo — see CONTRIBUTING.md for details.
+
+## New specifications v1000.0
+
+Local upgrade to the Xgo new specifications (28 Dec 2026). This package stays separate and single-purpose. Not published/pushed in this run.
+
+### How to use (steps)
+1. Open `index.html` in a browser — no install, no account.
+2. Use the new left-hand scrolling icon rail (Home, Triage, Copilot, SIEM, Surface, Hunting, Detect, Demo, Limits) or the top nav to move between pages; every rail button works.
+3. Open AI Alert Triage to sort the simulated demo alert queue, or ask the SOC Copilot a preset question.
+4. Read the Limits banner under the header before relying on anything you see.
+5. Run the tests: `NODE_PATH=/tmp/node_modules node test.js` (jsdom required) — 176/176 checks passing locally on 28 Dec 2026, including the new icon-rail/banner/README spec checks.
+
+### Honest limits
+Demo only, with simulated demo data for training and prototype use. No real network viewing, monitoring or blocking, no facial recognition, no people tracking, and not connected to any real security system.
+
+### Local / offline privacy
+Runs entirely in your browser, offline-first, with no network calls from this page. Anything you type or export stays on your device; nothing is sent anywhere. Phone-first layout with no horizontal overflow at 390px wide.
+
+- **Licence / permission rules:** All Rights Reserved © Joel Garland / Xgo. Ask first / open an issue before coding, pull request only, at least 1 approval, and moelzy merges. Nobody codes on this project without asking first.
+- **Guide / promo:** step-by-step guide picture `guide.png` and promo video `promo.mp4` are referenced here for the GitHub package where they exist; they are not in this local folder in this run, and nothing was published or pushed in this local upgrade.
