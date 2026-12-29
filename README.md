@@ -4,7 +4,7 @@ An original Xgo demo security operations copilot, inspired in layout only by the
 
 - **Version:** v1000.0 (upgraded from v1.0 on 13 Dec 2026; climbed v12.2 → v20.0, then v21.0 → v1000.0 the same day)
 - **Format:** Single-file HTML (`index.html`, ~88 KB) — open it in any modern browser, phone or desktop. No build step, no server, no dependencies, no external requests.
-- **Suggested price:** US$19
+- **Suggested price:** A$20/month
 
 ## What it is
 
@@ -88,7 +88,7 @@ A multi-page demo dashboard that shows how an AI-assisted SOC could work:
 
 ## What's new in v12.1 — changelog
 
-- **Peak-performance pass:** all DOM lookups cached once at load; navigation, in-app links, decoy cards and hunt buttons handled by single delegated listeners instead of dozens of individual ones; one-time renders use `DocumentFragment` (one DOM insert each); the live feed now prepends a single row per tick instead of re-rendering the whole list; the feed timer pauses when the tab is hidden (`visibilitychange` + `document.hidden`) and resumes on return.
+- **Peak-performance pass:** all DOM lookups cached once at load; navigation, in-app links, decoy cards and hunt buttons handled by single delegated listeners instead of dozens of individual ones; subscription renders use `DocumentFragment` (one DOM insert each); the live feed now prepends a single row per tick instead of re-rendering the whole list; the feed timer pauses when the tab is hidden (`visibilitychange` + `document.hidden`) and resumes on return.
 - **New demo pages:** Threat Hunting and Detection Engineering (15 pages total, up from 13), cross-linked to each other and to the Triage Hunting tab, with working in-app hunts and a local-only add-a-rule form.
 - **Local-only CSV export:** the triage queue exports as a CSV download with the header `# Xgo AI SOC Bot v12.1 — demo export — simulated data only — TEST-NET IPs only`. Nothing is sent anywhere.
 - **Polish:** consistent spacing/typography (shared spacer classes, spacing variables), refined cards (subtle hover lift) and buttons (press state), visible keyboard focus, `prefers-reduced-motion` support, horizontally scrollable nav and tighter layout on phones, `overflow-x: hidden` on the page — no overflow on mobile or desktop.
@@ -134,3 +134,12 @@ Runs entirely in your browser, offline-first, with no network calls from this pa
 
 - **Licence / permission rules:** All Rights Reserved © Joel Garland / Xgo. Ask first / open an issue before coding, pull request only, at least 1 approval, and moelzy merges. Nobody codes on this project without asking first.
 - **Guide / promo:** step-by-step guide picture `guide.png` and promo video `promo.mp4` are referenced here for the GitHub package where they exist; they are not in this local folder in this run, and nothing was published or pushed in this local upgrade.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
